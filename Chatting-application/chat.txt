@@ -1,0 +1,55 @@
+Server: Hii
+[21/02/2026 16:03] Server: Hii
+[21/02/2026 16:03] Client: Hey!
+Client: Hey!
+Server: How are You?
+[21/02/2026 16:03] Server: How are You?
+[21/02/2026 16:03] Client:  I am fine, how about you?
+Client:  I am fine, how about you?
+Server: I am also fine, I have a work for you, will you want to do that work?
+[21/02/2026 16:03] Server: I am also fine, I have a work for you, will you want to do that work?
+[21/02/2026 16:04] Client:  yes, tell me about the work
+Client:  yes, tell me about the work
+Server: good evening sir
+[21/02/2026 16:33] Server: good evening sir
+[21/02/2026 16:33] Client: good evening Jarvis. what is the latest news in India?
+Client: good evening Jarvis. what is the latest news in India?
+Server: Latest news is that, Indian cricket team was reached at Super-8 and will next match against South Africa in Ahmedabad on 22nd February 2026
+[21/02/2026 16:34] Server: Latest news is that, Indian cricket team was reached at Super-8 and will next match against South Africa in Ahmedabad on 22nd February 2026
+[21/02/2026 16:34] Client:  good, who will lead the team?
+Client:  good, who will lead the team?
+Server: Suryakumar Yadav is the captain of the team
+[21/02/2026 16:35] Server: Suryakumar Yadav is the captain of the team
+[21/02/2026 16:35] Client:  wow
+Client:  wow
+Server: yes sir, any thing else you want to know with me?
+[21/02/2026 16:35] Server: yes sir, any thing else you want to know with me?
+Server: hello sir
+[21/02/2026 16:46] Server: hello sir
+Server: hh
+[21/02/2026 16:46] Server: hh
+Server: hh
+[21/02/2026 16:46] Server: hh
+Server: hello sir
+[21/02/2026 16:46] Server: hello sir
+[21/02/2026 16:46] Client: hello
+Client: hello
+[21/02/2026 16:46] Client:  
+Client:  
+Server: hello sir
+[21/02/2026 16:48] Server: hello sir
+[21/02/2026 16:48] Client: hy 
+Client: hy 
+Server: hi tony
+Server: hy
+Client: hy
+Server: hy
+Server: hy tony
+Client: hi steve roger
+Server: where are you right now?
+Client: I am at New York and you? 
+Server: I am in Brazil
+Client: what are you doing over their? 
+Server: just enjoy the vacation 
+Client:  nice
+Server: hy
